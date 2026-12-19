@@ -77,7 +77,7 @@ Operations Manager roles record the highest average salary of approximately $85,
 
 ### 4. Retention & Attrition Analysis
 Provides a focused examination of employee exits, retention performance, voluntary and involuntary attrition, and workforce movements.
-![HR-Workforce-Analytics-PowerBI](HR-Analytics/Images/4_Retention_and_Attrition.jpg)
+![HR-Workforce-Analytics-PowerBI](HR-Analytics/Images/4_Retention_and-Attrition.jpg)
 
 **Key Performance Indicators (KPIs):**
 - Total Employee Exits: 172
